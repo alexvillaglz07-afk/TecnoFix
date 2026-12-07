@@ -1,0 +1,8 @@
+# Credenciales reales (nunca subir)
+mail_config.local.php
+
+# Respaldos y archivos del sistema
+respaldo_original/
+*.zip
+Thumbs.db
+.DS_Store
